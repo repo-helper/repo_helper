@@ -30,6 +30,7 @@ repo-helper==2020.12.18
 ├── jinja2>=2.11.3
 ├── jsonschema>=3.2.0
 ├── jsonschema-specifications>=2023.03.6
+├── lazy-importer>=0.1; python_version < "3.15"
 ├── license-expression>=30.0.0
 ├── mailbits~=0.2
 ├── markupsafe>=2.0
@@ -41,7 +42,7 @@ repo-helper==2020.12.18
 ├── platformdirs>=3.5.1
 ├── prettyprinter>=0.18.0
 ├── pydantic~=2.0
-├── pydantic-core==2.46.5
+├── pydantic-core==2.50.5
 ├── pygments>=2.2.0
 ├── pypi-json>=0.5.0
 ├── pypi-simple>=1.5.0
@@ -62,9 +63,9 @@ repo-helper==2020.12.18
 ├── tokenize-rt>=5.0.0
 ├── tomli>=2.0.1
 ├── toolz>=0.11.1
-├── typing-extensions!=3.10.0.1,!=4.7.0,>=4.15.0
+├── typing-extensions!=3.10.0.1,!=4.7.0,>=4.16.0
 ├── typing-inspect>=0.6.0
-├── typing-inspection>=0.4.2
+├── typing-inspection>=0.4.4
 ├── urllib3<3,>=1.26
 ├── webencodings>=0.4
 ├── whey>=0.0.12
