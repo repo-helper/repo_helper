@@ -213,7 +213,7 @@ lucas_c_hooks = Repo(
 
 flake2lint = Repo(
 		repo=make_github_url("domdfcoding", "flake2lint"),
-		rev="v0.4.3",
+		rev="v0.5.0",
 		hooks=["flake2lint"],
 		)
 
