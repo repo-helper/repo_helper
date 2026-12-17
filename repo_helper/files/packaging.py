@@ -164,7 +164,7 @@ def make_pyproject(repo_path: pathlib.Path, templates: Environment) -> List[str]
 			"wheel>=0.34.2",
 			"whey",
 			"repo-helper",
-			'flit-core<5,>=3.2; python_version >= "3.10"',
+			'flit-core<4.1,>=3.2; python_version >= "3.10"',
 			'flit-core<4,>=3.2; python_version < "3.10"',
 			"hatchling",
 			"hatch-requirements-txt",
@@ -189,8 +189,8 @@ def make_pyproject(repo_path: pathlib.Path, templates: Environment) -> List[str]
 	if templates.globals["use_flit"]:
 		build_backend = "flit_core.buildapi"
 	else:
-		if 'flit-core<5,>=3.2; python_version >= "3.10"' in build_requirements:
-			build_requirements.remove('flit-core<5,>=3.2; python_version >= "3.10"')  # type: ignore[arg-type]
+		if 'flit-core<4.1,>=3.2; python_version >= "3.10"' in build_requirements:
+			build_requirements.remove('flit-core<4.1,>=3.2; python_version >= "3.10"')  # type: ignore[arg-type]
 		if 'flit-core<4,>=3.2; python_version < "3.10"' in build_requirements:
 			build_requirements.remove('flit-core<4,>=3.2; python_version < "3.10"')  # type: ignore[arg-type]
 

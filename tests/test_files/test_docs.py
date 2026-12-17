@@ -24,7 +24,6 @@
 import pytest
 from coincidence.regressions import AdvancedFileRegressionFixture, check_file_output, check_file_regression
 from domdf_python_tools.paths import PathPlus
-from pytest_regressions.file_regression import FileRegressionFixture
 
 # this package
 import tests
@@ -50,18 +49,18 @@ from repo_helper.utils import resource
 def test_make_rtfd_case_1(
 		tmp_pathplus: PathPlus,
 		demo_environment: Environment,
-		file_regression: FileRegressionFixture,
+		advanced_file_regression: AdvancedFileRegressionFixture,
 		):
 	demo_environment.globals["tox_testenv_extras"] = "all"
 	managed_files = make_rtfd(tmp_pathplus, demo_environment)
 	assert managed_files == [".readthedocs.yml"]
-	check_file_output(tmp_pathplus / managed_files[0], file_regression)
+	check_file_output(tmp_pathplus / managed_files[0], advanced_file_regression)
 
 
 def test_make_rtfd_case_2(
 		tmp_pathplus: PathPlus,
 		demo_environment: Environment,
-		file_regression: FileRegressionFixture,
+		advanced_file_regression: AdvancedFileRegressionFixture,
 		):
 	demo_environment.globals["tox_testenv_extras"] = "all"
 	demo_environment.globals["additional_requirements_files"] = ["hello_world/submodule/requirements.txt"]
@@ -69,7 +68,7 @@ def test_make_rtfd_case_2(
 
 	managed_files = make_rtfd(tmp_pathplus, demo_environment)
 	assert managed_files == [".readthedocs.yml"]
-	check_file_output(tmp_pathplus / managed_files[0], file_regression)
+	check_file_output(tmp_pathplus / managed_files[0], advanced_file_regression)
 
 
 def test_make_404_page(tmp_pathplus: PathPlus, demo_environment: Environment):
@@ -190,11 +189,11 @@ def test_ensure_doc_requirements(tmp_pathplus: PathPlus, demo_environment: Envir
 def test_make_docutils_conf(
 		tmp_pathplus: PathPlus,
 		demo_environment: Environment,
-		file_regression: FileRegressionFixture,
+		advanced_file_regression: AdvancedFileRegressionFixture,
 		):
 	managed_files = make_docutils_conf(tmp_pathplus, demo_environment)
 	assert managed_files == ["doc-source/docutils.conf"]
-	check_file_output(tmp_pathplus / managed_files[0], file_regression)
+	check_file_output(tmp_pathplus / managed_files[0], advanced_file_regression)
 
 
 @pytest.mark.parametrize(

@@ -349,10 +349,10 @@ def test_ensure_tests_requirements(tmp_pathplus: PathPlus, demo_environment: Env
 	assert managed_files == [posixpath.join("tests", "requirements.txt")]
 
 	assert (tmp_pathplus / managed_files[0]).read_lines() == [
-			"coincidence>=0.2.0",
-			"coverage>=5.1",
+			"coincidence>=0.7.0",
+			"coverage<7.9,>=5.1",
 			"coverage-pyver-pragma>=0.2.1",
-			"pytest>=6.0.0",
+			"pytest<9.1,>=6.0.0",
 			"pytest-cov>=2.8.1",
 			"pytest-randomly>=3.7.0",
 			"pytest-timeout>=1.4.2",
@@ -366,11 +366,11 @@ def test_ensure_tests_requirements(tmp_pathplus: PathPlus, demo_environment: Env
 	assert managed_files == ["tests/requirements.txt"]
 
 	assert (tmp_pathplus / managed_files[0]).read_lines() == [
-			"coincidence>=0.2.0",
-			"coverage>=5.1",
+			"coincidence>=0.7.0",
+			"coverage<7.9,>=5.1",
 			"coverage-pyver-pragma>=0.2.1",
 			"lorem>=0.1.1",
-			"pytest>=6.0.0",
+			"pytest<9.1,>=6.0.0",
 			"pytest-cov>=2.8.1",
 			"pytest-randomly>=3.7.0",
 			"pytest-timeout>=1.4.2",
@@ -387,10 +387,10 @@ def test_ensure_tests_requirements_extras(tmp_pathplus: PathPlus, demo_environme
 	assert managed_files == [posixpath.join("tests", "requirements.txt")]
 
 	assert (tmp_pathplus / managed_files[0]).read_lines() == [
-			"coincidence>=0.2.0",
-			"coverage>=5.1",
+			"coincidence>=0.7.0",
+			"coverage<7.9,>=5.1",
 			"coverage-pyver-pragma>=0.2.1",
-			"pytest>=6.0.0",
+			"pytest<9.1,>=6.0.0",
 			"pytest-cov>=2.8.1",
 			"pytest-randomly>=3.7.0",
 			"pytest-timeout>=1.4.2",

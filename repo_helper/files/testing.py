@@ -556,7 +556,7 @@ class ToxConfig(IniConfigurator):
 		deps = [
 				"flake8>=3.8.2,<5",
 				"flake8-2020>=1.6.0",
-				"flake8-builtins>=1.5.3",
+				"flake8-builtins<=3.2.0,>=1.5.3",
 				"flake8-docstrings>=1.5.0",
 				"flake8-dunder-all>=0.1.1",
 				"flake8-encodings>=0.1.0",
@@ -578,7 +578,7 @@ class ToxConfig(IniConfigurator):
 				"git+https://github.com/python-formate/flake8-unused-arguments.git@magic-methods",
 				"git+https://github.com/python-formate/flake8-missing-annotations.git",
 				"git+https://github.com/domdfcoding/pydocstyle.git@stub-functions",
-				"pygments>=2.7.1",
+				"pygments<2.19.0,>=2.7.1",
 				]
 
 		if Version(self["python_deploy_version"]) < Version("3.8"):
@@ -1133,8 +1133,8 @@ def get_isort_config(repo_path: pathlib.Path, templates: Environment) -> Dict[st
 
 class TestsRequirementsManager(RequirementsManager):
 	target_requirements = {
-			ComparableRequirement("coverage>=5.1"),
-			ComparableRequirement("pytest>=6.0.0"),
+			ComparableRequirement("coverage<7.9,>=5.1"),
+			ComparableRequirement("pytest<9.1,>=6.0.0"),
 			ComparableRequirement("pytest-cov>=2.8.1"),
 			ComparableRequirement("pytest-randomly>=3.7.0"),
 			ComparableRequirement("pytest-timeout>=1.4.2"),

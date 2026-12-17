@@ -1,22 +1,19 @@
 # Docutils 0.19+ no longer support Python 3.6 but have differing output which breaks the regression tests.
 asttokens==2.0.5
-backports-entry-points-selectable>=1.0.2
+backports-entry-points-selectable<=1.3.0,>=1.0.2
 betamax>=0.8.1
 check-wheel-contents>=0.2.0
 coincidence>=0.2.0
-coverage>=5.1
+coverage<7.9,>=5.1
 coverage-pyver-pragma>=0.2.1
 docutils==0.18.1
-domdf-python-tools[testing]>=2.0.1
-importlib-metadata>=3.6.0
-iniconfig!=1.1.0,>=1.0.1
+iniconfig!=1.1.0,<2.2.0,>=1.0.1
 lorem>=0.1.1
 nh3==0.2.15; python_version < "3.9" and implementation_name == "pypy"
 pre-commit>=2.7.1
-pytest>=6.2.0
+pytest<9.1,>=6.2.0
 pytest-cov>=2.8.1
 pytest-randomly>=3.7.0
-pytest-regressions>=2.0.1
 pytest-rerunfailures>=9.1.1
 pytest-timeout>=1.4.2
 readme-renderer>=26.0
