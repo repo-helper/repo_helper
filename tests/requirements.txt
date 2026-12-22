@@ -6,7 +6,7 @@ check-wheel-contents>=0.2.0
 coincidence>=0.2.0
 coverage<7.9,>=5.1
 coverage-pyver-pragma>=0.2.1
-docutils==0.18.1
+docutils==0.23.1
 iniconfig!=1.1.0,<2.2.0,>=1.0.1
 lorem>=0.1.1
 nh3==0.2.15; python_version < "3.9" and implementation_name == "pypy"
