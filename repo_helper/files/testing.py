@@ -1149,7 +1149,7 @@ class TestsRequirementsManager(RequirementsManager):
 		if self._globals["pypi_name"] != "coverage-pyver-pragma":
 			self.target_requirements.add(ComparableRequirement("coverage-pyver-pragma>=0.2.1"))
 		if self._globals["pypi_name"] != "coincidence":
-			self.target_requirements.add(ComparableRequirement("coincidence>=0.2.0"))
+			self.target_requirements.add(ComparableRequirement("coincidence>=0.7.0"))
 
 	def merge_requirements(self) -> List[str]:
 		current_requirements, comments, invalid_lines = read_requirements(self.req_file, include_invalid=True)
